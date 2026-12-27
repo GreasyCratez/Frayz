@@ -1,0 +1,29 @@
+{
+  "name": "Frayz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Fryz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "FRAYZ",
+  "knobs": [
+    { "parameter": 3, "label": "Chance" },
+    { "parameter": 4, "label": "Smear" },
+    { "parameter": 10, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 7, "label": "Glitch" },
+    { "parameter": 6, "label": "Dissolve" },
+    { "parameter": 8, "label": "Time" }
+  ],
+  "file32": "VST/frayz-arm32.so",
+  "file64": "VST/frayz-arm64.so",
+  "description": "A delay and reverb that decides every cycle what to remember, how fast to play it and which way round, then lets it fray.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

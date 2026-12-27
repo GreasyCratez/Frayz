@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "frayz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": [
+    "reverb",
+    "glitch",
+    "lo-fi",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "delay",
+    "reverb",
+    "glitch",
+    "stereo"
+  ],
+  "vst3": "Fx|Delay"
+}
